@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<h1>Admin Dashboard</h1>
+
+<div>
+    <h2>Manage Elections</h2>
+    <a asp-action="CreateElection" class="btn btn-primary">Create Election</a>
+    <a asp-action="GetElectionList" class="btn btn-secondary">View Elections</a>
+</div>
+
+<div>
+    <h2>Manage Candidates</h2>
+    <a asp-action="RegisterForCandidate" class="btn btn-primary">Register Candidate</a>
+    <a asp-action="GetCandidateList" class="btn btn-secondary">View Candidates</a>
+</div>
+
+<div>
+    <h2>Manage Voters</h2>
+    <a asp-action="GetVoterList" class="btn btn-secondary">View Voters</a>
+</div>
+

@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\viewmodels\\votedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\viewmodels\\votedetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\viewmodels\\resultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\viewmodels\\resultviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\voter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\voter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\election.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\election.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|d:\\onlineelectionsystem\\onlineelectionsystem\\models\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BEBA26B-287B-452F-A36D-F55607E3BB37}|OnlineElectionSystem.csproj|solutionrelative:models\\administrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoteDetailsViewModel.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\ViewModels\\VoteDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\VoteDetailsViewModel.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\ViewModels\\VoteDetailsViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\VoteDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:24:08.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultViewModel.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\ViewModels\\ResultViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\ResultViewModel.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\ViewModels\\ResultViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\ResultViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:24:00.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Voter.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Voter.cs",
+              "RelativeDocumentMoniker": "Models\\Voter.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Voter.cs",
+              "RelativeToolTip": "Models\\Voter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:23:34.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vote.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Vote.cs",
+              "RelativeDocumentMoniker": "Models\\Vote.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Vote.cs",
+              "RelativeToolTip": "Models\\Vote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:23:22.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:23:14.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Election.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Election.cs",
+              "RelativeDocumentMoniker": "Models\\Election.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Election.cs",
+              "RelativeToolTip": "Models\\Election.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:23:00.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Candidate.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Candidate.cs",
+              "RelativeDocumentMoniker": "Models\\Candidate.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Candidate.cs",
+              "RelativeToolTip": "Models\\Candidate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:22:52.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Administrator.cs",
+              "DocumentMoniker": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Administrator.cs",
+              "RelativeDocumentMoniker": "Models\\Administrator.cs",
+              "ToolTip": "D:\\OnlineElectionSystem\\OnlineElectionSystem\\Models\\Administrator.cs",
+              "RelativeToolTip": "Models\\Administrator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-01T05:22:36.098Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
